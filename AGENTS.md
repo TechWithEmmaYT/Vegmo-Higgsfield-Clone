@@ -36,3 +36,13 @@ Retain qualifying friction even if it is later fixed or worked around; record th
 Before the final response, run one reporting pass. If candidates remain, run `npx --no-install next internal agent-feedback-instructions` once from the directory whose `package.json` declares `next` without piping or truncating its output. Follow its output or error guidance. If a network sandbox blocks it, retry with network access; if it still returns no output, continue normally.
 
 <!-- END:nextjs-agent-feedback -->
+
+## Project documents
+
+- Before planning or implementing any feature, read [Vegmo v1 product specification and implementation plan](docs/plans/2026-12-19-vegmo.md). It is the source of truth for scope, data model, and delivery decisions.
+
+<!-- TRIGGER.DEV SKILLS START -->
+## Trigger.dev agent skills
+
+This project has Trigger.dev agent skills installed in `.agents/skills/`. Before writing or changing Trigger.dev code (background tasks, scheduled tasks, realtime, or chat.agent AI agents), load the most relevant skill: `trigger-getting-started`, `trigger-cost-savings`, `trigger-authoring-tasks`, `trigger-realtime-and-frontend`.
+<!-- TRIGGER.DEV SKILLS END -->

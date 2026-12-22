@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "plan-project": {
+      "commit": "0bf284943b1920660ceb25ec686a34f50315a019",
+      "computedHash": "37d13af1228603117bd35ba3a15ff80db29c55a0747893ee4eb588038972a56a",
+      "skillPath": "skills/plan-project/SKILL.md",
+      "source": "TechWithEmmaYT/TechwithEmma-Skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
